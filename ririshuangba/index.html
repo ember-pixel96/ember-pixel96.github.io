@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日日爽_天天亚洲_亚洲健康生活方式品牌</title>
+<meta name="description" content="日日爽是专注亚洲日常健康生活的品牌，以天天亚洲理念提供清爽茶饮、轻食与生活周边，倡导每天舒服一点的亚洲生活方式。">
+<meta name="keywords" content="日日爽,天天亚洲,亚洲生活方式,清爽茶饮,轻食,健康日常">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="日日爽_天天亚洲_亚洲健康生活方式品牌">
+<meta property="og:description" content="日日爽以天天亚洲为核心理念，提供清爽茶饮、轻食与日常好物，让每一天都舒服一点。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f7b6c;
+  --brand-dark:#0a5a4f;
+  --brand-light:#e3f3ef;
+  --accent:#eab845;
+  --accent-soft:#fbf2d8;
+  --ink:#1d2a28;
+  --ink-soft:#4a5a57;
+  --muted:#7b8b88;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --line:#dbe6e3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,123,108,.10);
+  --shadow-lg:0 18px 48px rgba(10,90,79,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#3bb3a0);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(15,123,108,.28);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;gap:.3rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1.1rem !important;
+  font-weight:600;box-shadow:0 6px 14px rgba(15,123,108,.25);
+}
+.nav-cta:hover{background:var(--brand-dark) !important}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(234,184,69,.20),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(59,179,160,.18),transparent 60%),
+    linear-gradient(160deg,#eef8f5 0%,#f7faf9 60%);
+  padding:3.6rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#7a5a0a;border:1px solid #f0dda6;
+  font-size:.78rem;font-weight:600;letter-spacing:.08em;
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.25;letter-spacing:-.01em;color:var(--brand-dark);font-weight:800}
+h1 span{background:linear-gradient(180deg,transparent 62%,rgba(234,184,69,.5) 62%);padding:0 .1em}
+.hero-lead{margin-top:1.1rem;color:var(--ink-soft);font-size:1.03rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(15,123,108,.24)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);font-weight:800;line-height:1.3}
+.stat small{color:var(--muted);font-size:.8rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:20px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;max-width:82%;
+}
+.hero-badge .dot{width:34px;height:34px;border-radius:10px;background:var(--brand-light);display:grid;place-items:center;color:var(--brand-dark);font-weight:800}
+.hero-badge b{font-size:.88rem;display:block;color:var(--ink)}
+.hero-badge small{font-size:.74rem;color:var(--muted)}
+
+/* ===== Section base ===== */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--brand-dark);font-weight:800;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin-top:.6rem;font-size:.98rem}
+.kicker{color:var(--brand);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+
+/* ===== About ===== */
+.about{background:#fff;border-block:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:var(--radius);aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem;font-size:.98rem}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.4rem}
+.pillar{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.pillar b{display:block;color:var(--brand-dark);font-size:.92rem}
+.pillar small{color:var(--muted);font-size:.78rem;line-height:1.5;display:block;margin-top:.18rem}
+
+/* ===== Products / filter ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(15,123,108,.22)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfe0d8}
+.card-img{position:relative;overflow:hidden;aspect-ratio:4/3}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.04rem;color:var(--ink);font-weight:700}
+.card-body p{font-size:.86rem;color:var(--ink-soft);line-height:1.65}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.price{color:var(--brand-dark);font-weight:800;font-size:.92rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.26rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+}
+.like-btn:hover{border-color:#e5a3a3;color:#c2413f}
+.like-btn.liked{background:#fdeceb;border-color:#f3bcba;color:#c2413f;font-weight:700}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.92rem}
+
+/* ===== Daily rhythm ===== */
+.rhythm{background:linear-gradient(180deg,#fff,var(--brand-light));border-block:1px solid var(--line)}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.tl-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;position:relative;transition:.24s}
+.tl-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.tl-item::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.72rem;font-weight:800;color:var(--brand);letter-spacing:.1em;
+  display:inline-block;background:var(--brand-light);padding:.1rem .5rem;border-radius:6px;margin-bottom:.65rem;
+}
+.tl-item h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.35rem}
+.tl-item p{font-size:.84rem;color:var(--ink-soft)}
+
+/* ===== Stories / news ===== */
+.stories{background:#fff;border-block:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.story{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.6rem;transition:.24s}
+.story:hover{background:#fff;box-shadow:var(--shadow);transform:translateY(-4px)}
+.story time{font-size:.76rem;color:var(--muted);letter-spacing:.04em}
+.story h3{font-size:1.02rem;color:var(--ink);line-height:1.45}
+.story p{font-size:.86rem;color:var(--ink-soft);flex:1}
+.story .more{font-size:.83rem;font-weight:600;color:var(--brand)}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:.25s;font-size:.9rem}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.9rem}
+.faq-a p{padding:0 1.15rem 1.05rem}
+.faq-item.open .faq-a{max-height:280px}
+
+/* ===== Contact / CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#12907e 55%,#2aa391);
+  color:#fff;border-radius:24px;padding:2.8rem 2rem;position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(234,184,69,.18)}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,2.8vw,1.9rem);margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.86);max-width:36rem;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;position:relative;z-index:1}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:var(--accent-soft);text-decoration:none;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-outline:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+
+/* ===== Footer ===== */
+.site-footer{background:#0d2a26;color:#c9d9d5;padding:3rem 0 1.4rem;margin-top:3.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.85rem;color:#a9c2bd;line-height:1.8}
+.site-footer ul{list-style:none}
+.site-footer a{color:#cfe4df;font-size:.85rem}
+.site-footer a:hover{color:var(--accent);text-decoration:none}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem}
+.footer-brand .logo small{color:#8fb3ac}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.78rem;color:#8fb3ac}
+
+/* ===== Toast & misc ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0d2a26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.share-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.mini-btn{
+  background:var(--bg);border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .9rem;font-size:.8rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.saved{background:var(--accent-soft);border-color:#f0dda6;color:#7a5a0a;font-weight:700}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:600px}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .nav-cta{text-align:center}
+  .hero{padding:2.4rem 0 2.4rem}
+  .hero-stats{gap:1.2rem}
+  .stat b{font-size:1.28rem}
+  section{padding:2.4rem 0}
+  .pillars{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{padding:2rem 1.3rem;border-radius:18px}
+  .hero-badge{left:8px;bottom:10px;padding:.55rem .8rem}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .header-inner{padding:.55rem 0}
+  .logo{font-size:1rem}
+  .logo-mark{width:34px;height:34px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日日爽 首页">
+      <span class="logo-mark" aria-hidden="true">日</span>
+      <span>日日爽<small>天天亚洲 · DAILY FRESH</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#products">清爽好物</a></li>
+        <li><a href="#rhythm">一日节奏</a></li>
+        <li><a href="#stories">亚洲观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#contact">加入日日爽</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">天天亚洲 · 日日清爽</span>
+        <h1 id="hero-title">日日爽：把<span>天天亚洲</span>的清爽日常带回身边</h1>
+        <p class="hero-lead">日日爽是一个从亚洲城市生活里长出来的健康生活方式品牌。我们相信，舒服不等于将就：一杯冷泡茶的清冽、一份轻食的踏实、一次按时休息的自觉，都是天天亚洲里最值得坚持的小事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看清爽好物 →</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 城</b><small>亚洲城市日常灵感</small></div>
+          <div class="stat"><b>36 款</b><small>清爽茶饮与轻食</small></div>
+          <div class="stat"><b>8 年</b><small>深耕日常健康体验</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=70" alt="日日爽清爽茶饮与轻食摆放在亚洲风格的木桌上" width="900" height="760" fetchpriority="high">
+        <figcaption class="hero-badge">
+          <span class="dot" aria-hidden="true">✓</span>
+          <span><b>今日推荐：冷萃乌龙</b><small>低负担 · 回甘长 · 适合午后</small></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="日日爽团队在明亮空间里调制亚洲风味茶饮" width="900" height="720" loading="lazy">
+        <div class="about-text">
+          <span class="kicker">品牌故事</span>
+          <h2 id="about-title">从一杯茶开始的日日爽</h2>
+          <p>日日爽的第一间小铺开在一条并不起眼的街角。我们发现，很多人对“健康”这件事既向往又疲惫：要么太复杂，要么太寡淡。于是我们给自己定了一个很朴素的命题——让天天亚洲的日常，变得清爽一点、可行一点。</p>
+          <p>我们用亚洲各地常见的原料做减法：乌龙、大麦、陈皮、青柠、紫苏、薏米。它们不昂贵，却经得起时间。日日爽不追求瞬间的刺激，只在意喝完之后的舒服，以及第二天还愿意再来的那份自然。</p>
+          <p>今天，日日爽的产品从茶饮延伸到轻食与生活周边，但那句初心没有变：天天亚洲，日日清爽。</p>
+          <div class="pillars">
+            <div class="pillar"><b>真材实料</b><small>看得懂的配料表，少一点添加与修饰。</small></div>
+            <div class="pillar"><b>轻负担</b><small>控糖与分量设计，让身体更轻松。</small></div>
+            <div class="pillar"><b>亚洲风味</b><small>从街巷与厨房里汲取熟悉的味道。</small></div>
+            <div class="pillar"><b>日日可续</b><small>不靠意志力硬撑，靠习惯慢慢积累。</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">清爽好物</span>
+        <h2 id="products-title">日日爽的茶饮与轻食清单</h2>
+        <p>以下为日日爽在售的常青款，按使用场景分类。点击标签即可筛选，喜欢的那一款可以点个赞留下痕迹。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按场景筛选产品">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">茶饮</button>
+        <button class="chip" data-filter="food" aria-pressed="false">轻食</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活周边</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="tea">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=700&q=70" alt="日日爽冷萃乌龙茶饮" width="700" height="525" loading="lazy">
+            <span class="card-tag">茶饮</span>
+          </div>
+          <div class="card-body">
+            <h3>冷萃乌龙 · 晨间款</h3>
+            <p>低温慢萃 8 小时，茶汤清透，回甘绵长，适合搭一份简单的早餐。</p>
+            <div class="card-meta">
+              <span class="price">¥ 18 / 瓶</span>
+              <button class="like-btn" type="button" data-likes="126" aria-pressed="false">♥ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="tea">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="日日爽青柠陈皮气泡茶" width="700" height="525" loading="lazy">
+            <span class="card-tag">茶饮</span>
+          </div>
+          <div class="card-body">
+            <h3>青柠陈皮气泡</h3>
+            <p>青柠的酸与陈皮的香叠在一起，气泡细密，午后犯困时来一瓶刚好。</p>
+            <div class="card-meta">
+              <span class="price">¥ 20 / 瓶</span>
+              <button class="like-btn" type="button" data-likes="89" aria-pressed="false">♥ <span>89</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="food">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=70" alt="日日爽紫苏鸡丝轻食碗" width="700" height="525" loading="lazy">
+            <span class="card-tag">轻食</span>
+          </div>
+          <div class="card-body">
+            <h3>紫苏鸡丝轻食碗</h3>
+            <p>紫苏、嫩鸡丝与时蔬的清爽组合，油醋比例克制，吃完不觉得沉。</p>
+            <div class="card-meta">
+              <span class="price">¥ 32 / 份</span>
+              <button class="like-btn" type="button" data-likes="204" aria-pressed="false">♥ <span>204</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="food">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=70" alt="日日爽薏米山药粥" width="700" height="525" loading="lazy">
+            <span class="card-tag">轻食</span>
+          </div>
+          <div class="card-body">
+            <h3>薏米山药暖粥</h3>
+            <p>小火熬到米粒开花，微甜不腻，是阴雨天与加班夜里最稳妥的安慰。</p>
+            <div class="card-meta">
+              <span class="price">¥ 26 / 份</span>
+              <button class="like-btn" type="button" data-likes="157" aria-pressed="false">♥ <span>157</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="日日爽随行冷萃玻璃瓶" width="700" height="525" loading="lazy">
+            <span class="card-tag">生活周边</span>
+          </div>
+          <div class="card-body">
+            <h3>随行冷萃瓶</h3>
+            <p>耐冷耐热的高硼硅瓶身，塞上滤网就能自己泡，通勤路上也自在。</p>
+            <div class="card-meta">
+              <span class="price">¥ 79 / 只</span>
+              <button class="like-btn" type="button" data-likes="63" aria-pressed="false">♥ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="日日爽亚麻手袋与茶包收纳袋" width="700" height="525" loading="lazy">
+            <span class="card-tag">生活周边</span>
+          </div>
+          <div class="card-body">
+            <h3>亚麻茶包收纳袋</h3>
+            <p>轻薄的亚麻布，分出茶包与餐具的格位，让桌面保持简单清爽。</p>
+            <div class="card-meta">
+              <span class="price">¥ 45 / 件</span>
+              <button class="like-btn" type="button" data-likes="41" aria-pressed="false">♥ <span>41</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂时没有展示的好物，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Rhythm -->
+  <section class="rhythm" id="rhythm" aria-labelledby="rhythm-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">一日节奏</span>
+        <h2 id="rhythm-title">天天亚洲，是从早到晚的四个小动作</h2>
+        <p>日日爽不提供复杂的健康方案，只把“清爽”拆成一天里可以完成的小段落。你可以从任意一段开始。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>晨起 · 先喝温水</h3>
+          <p>起床后先补 200 毫升温水，再决定今天的第一杯茶。身体醒了，口味才不会替你做主。</p>
+        </div>
+        <div class="tl-item">
+          <h3>午间 · 七分饱</h3>
+          <p>轻食碗与暖粥的意义不是节食，而是让你在下午两点还能保持清醒的判断力。</p>
+        </div>
+        <div class="tl-item">
+          <h3>午后 · 一杯好茶</h3>
+          <p>用冷萃或气泡茶替代第三杯咖啡，给情绪一个缓慢回落的坡度。</p>
+        </div>
+        <div class="tl-item">
+          <h3>夜晚 · 收一收</h3>
+          <p>把杯子洗净、把桌面清空，二十分钟的整洁感，往往比熬夜更能修复第二天。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="stories" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">亚洲观察</span>
+        <h2 id="stories-title">日日爽笔记：关于清爽日常的三则记录</h2>
+        <p>我们持续记录亚洲城市里的饮食与生活变化，把观察整理成可读的短笔记，供你参考。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>低糖茶饮正在回到“好喝”本身</h3>
+          <p>过去两年，亚洲多座城市的茶饮菜单开始减少糖度选项的复杂度，转而强调茶底与香气。日日爽在新一季冷萃系列中把糖度固定在两档，把注意力还给茶叶本身的回甘，这让复购率反而更稳定。</p>
+          <a class="more" href="#products">查看相关茶饮 →</a>
+        </article>
+        <article class="story">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>一人食的“轻”不等于“少”</h3>
+          <p>在首尔、台北与广州的门店走访中，我们发现独食客最在意的不是分量小，而是搭配完整：有蛋白质、有纤维、有一点温度。日日爽因此把轻食碗的蔬菜比例调到一半，并保留一份热汤或暖粥作为搭配。</p>
+          <a class="more" href="#rhythm">看看一日节奏 →</a>
+        </article>
+        <article class="story">
+          <time datetime="2026-09-22">2026 年 09 月 22 日</time>
+          <h3>把“休息”写进产品说明里</h3>
+          <p>越来越多消费者会问：这杯茶适合什么时候喝？日日爽开始在包装上标注建议时段，例如晨间款、午后款与夜间款。这个看似微小的改动，让天天亚洲的清爽理念变得更容易被日常执行。</p>
+          <a class="more" href="#faq">阅读常见问答 →</a>
+        </article>
+      </div>
+      <div class="share-row">
+        <button class="mini-btn" type="button" id="copyLink">复制本页链接</button>
+        <button class="mini-btn" type="button" id="saveBtn" aria-pressed="false">收藏日日爽</button>
+        <button class="mini-btn" type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于日日爽与天天亚洲，你可能想问</h2>
+        <p>我们整理了被问得最多的几个问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日日爽的茶饮适合每天喝吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日日爽的常青款茶饮以低糖与清淡茶底为设计前提，适合作为日常饮品的常见选择。但每个人对咖啡因与糖分的耐受不同，建议根据自身情况安排饮用时段，晚间可选择无咖啡因的谷物类茶饮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“天天亚洲”具体指什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>天天亚洲是日日爽的品牌主张，指的是把亚洲各地日常饮食里那些简单、可持续的做法，重新带回现代生活。它不指某个国家或某种菜系，而是一种重视适度与节奏的生活态度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻食碗的分量会不会不够？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们的轻食碗按一餐的完整搭配设计，包含蛋白质、主食与足量蔬菜。若你活动量较大，可以搭配一份暖粥或额外加一份蛋白，门店与线上均可选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">周边产品与茶饮是同一套用料标准吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们对面料与瓶身材质同样保持克制：亚麻、高硼硅玻璃等可长期使用的材料优先。日日爽希望周边能陪你很久，而不是增加一次性的负担。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contact-title">加入日日爽，把清爽过成习惯</h2>
+        <p>订阅日日爽的双周通讯，获取新茶饮试饮、轻食搭配与亚洲生活观察。我们每月只发出两封邮件，不打扰，也不堆砌。</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="#products">浏览全部好物</a>
+          <a class="btn btn-outline" href="#stories">阅读亚洲观察</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="日日爽 首页">
+          <span class="logo-mark" aria-hidden="true">日</span>
+          <span>日日爽<small>天天亚洲 · DAILY FRESH</small></span>
+        </a>
+        <p>日日爽专注亚洲日常健康生活，以清爽茶饮、轻食与生活周边，陪伴每一天的小小坚持。</p>
+      </div>
+      <div>
+        <h3>探索</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#products">清爽好物</a></li>
+          <li><a href="#rhythm">一日节奏</a></li>
+          <li><a href="#stories">亚洲观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">通讯订阅</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <p>日日爽生活品牌<br>以天天亚洲为长期主张<br>内容更新于 2026 年 12 月</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日日爽 · 保留所有权利</span>
+      <span>日日爽 · 天天亚洲 · 清爽日常</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+      toast(liked ? '已点赞，谢谢喜欢这一款' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，欢迎分享日日爽'); }
+    function fail(){ toast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(e){ fail(); }
+    }
+  });
+
+  /* 收藏状态 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '已收藏 ✓' : '收藏日日爽';
+    toast(saved ? '已收藏，可在下次快速找到日日爽' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('分享提示：可复制链接发送给朋友，一起过天天亚洲的清爽日常');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "日日爽",
+      "alternateName": "天天亚洲",
+      "slogan": "天天亚洲，日日清爽",
+      "description": "日日爽是专注亚洲日常健康生活的品牌，提供清爽茶饮、轻食与生活周边。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "日日爽官方网站",
+      "inLanguage": "zh-CN",
+      "description": "日日爽以天天亚洲为品牌主张，分享清爽茶饮、轻食搭配与亚洲生活观察。",
+      "publisher": { "@type": "Brand", "name": "日日爽" }
+    }
+  ]
+}
+</script>
+</body>
+</html>
